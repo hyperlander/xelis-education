@@ -1,7 +1,9 @@
 name: Deploy website
 
-# Enable when GitHub Pages is configured for this repo (Settings → Pages → GitHub Actions).
+# Settings → Pages → Build and deployment → Source: **GitHub Actions**
 on:
+  push:
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:

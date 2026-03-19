@@ -54,9 +54,13 @@ Output is generated in `site/`.
 - `node scripts/verify-official-links.mjs` checks official external links
 - `node scripts/render-learning-media.mjs` generates `docs/learning-media.md`
 
-## Deployment
+## Deployment (GitHub Pages)
 
-GitHub Pages deployment is configured in `.github/workflows/deploy-website.yml` and publishes the MkDocs `site/` artifact.
+1. Repo **Settings → Pages → Build and deployment**: set **Source** to **GitHub Actions** (not “Deploy from a branch”).
+2. Ensure `mkdocs.yml` **`site_url`** matches your live URL, e.g. `https://<user>.github.io/<repo>/` — wrong or missing values cause **404** or broken CSS on project pages.
+3. Push to `main` / `master` runs **Deploy website**, or run it manually under **Actions**.
+
+Published site (this fork): [hyperlander.github.io/xelis-education](https://hyperlander.github.io/xelis-education/)
 
 ## Contributing
 

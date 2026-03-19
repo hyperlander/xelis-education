@@ -3,8 +3,12 @@ site_name: XOEI
 site_description: Open education for the XELIS blockchain ecosystem
 site_author: XOEI contributors
 
-repo_url: https://github.com/xelis-project/xelis-blockchain
-edit_uri: ""
+# Required for GitHub Project Pages (<user>.github.io/<repo>/).
+# Change this if you fork or use a custom domain.
+site_url: https://hyperlander.github.io/xelis-education/
+
+repo_url: https://github.com/hyperlander/xelis-education
+edit_uri: edit/main/docs/
 
 theme:
   name: material
