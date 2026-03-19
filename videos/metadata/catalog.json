@@ -1,0 +1,77 @@
+{
+  "updated": "2026-03-19",
+  "license": "Metadata CC0-1.0; linked third-party content retains its own licenses",
+  "tracks": [
+    {
+      "id": "b1",
+      "title": "Orientation: docs, FAQ, and explorers",
+      "description": "Use the official introduction, FAQ, and mainnet explorer together before diving into features.",
+      "level": "beginner",
+      "duration_minutes": 15,
+      "status": "published",
+      "links": [
+        { "label": "Documentation", "href": "https://docs.xelis.io/" },
+        { "label": "FAQ", "href": "https://docs.xelis.io/faq" },
+        { "label": "Mainnet explorer", "href": "https://explorer.xelis.io/" },
+        { "label": "Official YouTube", "href": "https://www.youtube.com/@xelis_project" }
+      ]
+    },
+    {
+      "id": "b2",
+      "title": "Networks, prefixes, and wallets",
+      "description": "Mainnet vs testnet, xel/xet prefixes, and wallet feature overview (integrated address, XSWD, multisig).",
+      "level": "beginner",
+      "duration_minutes": 20,
+      "status": "published",
+      "links": [
+        { "label": "Testnet explorer", "href": "https://testnet-explorer.xelis.io/" },
+        { "label": "Integrated address", "href": "https://docs.xelis.io/features/wallet/integrated-address" },
+        { "label": "XSWD", "href": "https://docs.xelis.io/features/wallet/xswd" },
+        { "label": "MultiSig", "href": "https://docs.xelis.io/features/wallet/multisig" }
+      ]
+    },
+    {
+      "id": "i1",
+      "title": "Mining: XELIS Hash and difficulty",
+      "description": "CPU/GPU-oriented PoW, Kalman-based difficulty, and reading emissions context from official docs.",
+      "level": "intermediate",
+      "duration_minutes": 25,
+      "status": "published",
+      "links": [
+        { "label": "XELIS Hash", "href": "https://docs.xelis.io/features/mining/xelis-hash" },
+        { "label": "Difficulty adjustment", "href": "https://docs.xelis.io/features/mining/difficulty-adjustment" },
+        { "label": "Tokenomics (docs)", "href": "https://docs.xelis.io/tokenomics" }
+      ]
+    },
+    {
+      "id": "a1",
+      "title": "Privacy stack: encryption and proofs",
+      "description": "Homomorphic encryption, ZK proofs, and confidential assets — from official feature pages and FAQ.",
+      "level": "advanced",
+      "duration_minutes": 35,
+      "status": "published",
+      "links": [
+        { "label": "Homomorphic encryption", "href": "https://docs.xelis.io/features/privacy/homomorphic-encryption" },
+        { "label": "Zero-knowledge proof", "href": "https://docs.xelis.io/features/privacy/zero-knowledge-proof" },
+        { "label": "Confidential assets", "href": "https://docs.xelis.io/features/privacy/confidential-assets" },
+        { "label": "FAQ — private blockchain", "href": "https://docs.xelis.io/faq" }
+      ]
+    },
+    {
+      "id": "d1",
+      "title": "Developer: Silex, XVM, and Playground",
+      "description": "Read Silex docs, opcode reference, run examples in the Playground, clone xelis-vm and the node.",
+      "level": "developer",
+      "duration_minutes": 45,
+      "status": "published",
+      "links": [
+        { "label": "Silex Lang", "href": "https://docs.xelis.io/features/smart-contracts/silex" },
+        { "label": "XVM Opcodes", "href": "https://docs.xelis.io/features/smart-contracts/opcodes" },
+        { "label": "Silex Playground", "href": "https://playground.xelis.io/" },
+        { "label": "xelis-vm", "href": "https://github.com/xelis-project/xelis-vm" },
+        { "label": "Build from source", "href": "https://docs.xelis.io/getting-started/build-from-source-code" },
+        { "label": "Development status", "href": "https://docs.xelis.io/development-status" }
+      ]
+    }
+  ]
+}

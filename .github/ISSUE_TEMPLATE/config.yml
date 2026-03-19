@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official XELIS documentation
+    url: https://docs.xelis.io/
+    about: Protocol truth, wallet issues, and node operations — start here.
+  - name: XELIS GitHub (node)
+    url: https://github.com/xelis-project/xelis-blockchain
+    about: Core implementation bug reports and feature requests.

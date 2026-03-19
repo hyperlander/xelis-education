@@ -1,0 +1,97 @@
+# XELIS Open Education Initiative — MkDocs site
+site_name: XOEI
+site_description: Open education for the XELIS blockchain ecosystem
+site_author: XOEI contributors
+
+repo_url: https://github.com/xelis-project/xelis-blockchain
+edit_uri: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: teal
+      accent: green
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: teal
+      accent: green
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: en
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Introduction: intro.md
+  - Documentation:
+      - What is XELIS?: what-is-xelis.md
+      - Network & consensus: network-consensus.md
+      - Getting started:
+          - Learning path: getting-started/learning-path.md
+          - Official resources: getting-started/official-resources.md
+      - Features:
+          - BlockDAG overview: features/blockdag.md
+          - Privacy stack: features/privacy.md
+          - Mining & XELIS Hash: features/mining.md
+          - Smart contracts & XVM: features/smart-contracts.md
+  - Tutorials:
+      - "01 — Introduction to XELIS": tutorials/01-introduction-to-xelis.md
+      - "02 — Privacy concepts": tutorials/02-privacy-concepts.md
+      - "03 — BlockDAG intuition": tutorials/03-blockdag-intuition.md
+  - Developer:
+      - Overview: developer/index.md
+      - Node & protocol: developer/node.md
+      - Mining & PoW: developer/mining.md
+      - Smart contracts: developer/smart-contracts.md
+      - XVM: developer/xvm.md
+      - Rust & tooling: developer/rust.md
+  - Learning media: learning-media.md
+  - Research:
+      - Overview: research/index.md
+      - Papers: research/papers.md
+      - Notes: research/notes/blockdag-reading-note.md
+      - Reproducibility checklist: research/analysis/reproducibility-checklist.md
+  - Contribute: contribute.md
+
+extra:
+  social:
+    - icon: fontawesome/solid/book
+      link: https://docs.xelis.io/
+      name: Official XELIS docs
+    - icon: fontawesome/brands/github
+      link: https://github.com/xelis-project
+      name: XELIS on GitHub
+
+copyright: Copyright &copy; XOEI contributors — MIT License
